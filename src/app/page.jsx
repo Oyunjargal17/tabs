@@ -71,19 +71,37 @@ const TabsList = () => {
     setActiveBtn("CUKER");
   };
   return (
-    <div className="bg-[#f9fafc] h-screen flex flex-col md:flex-row md:items-center">
+    <div className="bg-[#f9fafc] h-screen flex flex-col md:flex-row md:items-center md:justify-center">
       <div className="flex gap-6 justify-center py-20 items-center">
-        <div className="flex md:flex-col md:items-start gap-6 md:gap-7">
-          <button onClick={showTommy} className="text-xl hover:text-[#34bfaf]">
+        <div className="flex md:flex-col md:items-start md:ml-25 gap-6 md:gap-7">
+          <button
+            onClick={showTommy}
+            className={`text-xl hover:text-[#34bfaf] ${
+              activeBtn === "TOMMY"
+                ? "text-[#34bfaf] md:ml-6 md:border-l-4 md:border-[#15b8a5] md:pl-8"
+                : ""
+            }`}
+          >
             TOMMY
           </button>
           <button
             onClick={showBigdrop}
-            className="text-xl hover:text-[#34bfaf]"
+            className={`text-xl hover:text-[#34bfaf] ${
+              activeBtn === "BIGDROP"
+                ? "text-[#34bfaf] md:ml-6 md:border-l-4 md:border-[#15b8a5] md:pl-8"
+                : ""
+            }`}
           >
             BIGDROP
           </button>
-          <button onClick={showCuker} className="text-xl hover:text-[#34bfaf]">
+          <button
+            onClick={showCuker}
+            className={`text-xl hover:text-[#34bfaf] ${
+              activeBtn === "CUKER"
+                ? "text-[#34bfaf] md:ml-6 md:border-l-4 md:border-[#15b8a5] md:pl-8"
+                : ""
+            }`}
+          >
             CUKER
           </button>
         </div>
